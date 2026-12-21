@@ -27,7 +27,6 @@
     "@types/passport-jwt": "^4.0.1",
     "@types/passport-local": "^1.0.38",
     "@types/supertest": "^7.2.1",
-    "codecov": "^3.8.3",
     "cross-env": "^10.1.0",
     "eslint": "^10.13.0",
     "eslint-config-prettier": "^10.1.8",
@@ -73,5 +72,9 @@
     "redis": "^6.3.0",
     "rss-parser": "^3.13.0",
     "winston": "^3.19.0"
+  },
+  "resolutions": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.10"
   }
 }
